@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:gift",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        { "type": "minecraft:item", "name": "the_liminal_divide:music_disc_found_footage", "weight": 1 },
+
+        { "type": "minecraft:item", "name": "the_liminal_divide:music_disc_youre_done", "weight": 3 },
+        { "type": "minecraft:item", "name": "the_liminal_divide:music_disc_six_forty_seven", "weight": 3 },
+        { "type": "minecraft:item", "name": "the_liminal_divide:music_disc_burning_memory", "weight": 3 },
+        { "type": "minecraft:item", "name": "the_liminal_divide:music_disc_world_on_fire", "weight": 3 },
+        { "type": "minecraft:item", "name": "the_liminal_divide:music_disc_looping_the_rooms", "weight": 3 },
+        { "type": "minecraft:item", "name": "the_liminal_divide:music_disc_radio_mix", "weight": 3 }
+      ]
+    }
+  ]
+}

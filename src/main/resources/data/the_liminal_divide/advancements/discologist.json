@@ -1,0 +1,33 @@
+{
+  "parent": "the_liminal_divide:data_recovery",
+  "display": {
+    "icon": {
+      "item": "the_liminal_divide:music_disc_youre_done"
+    },
+    "title": {
+      "translate": "advancements.the_liminal_divide.discologist.title"
+    },
+    "description": {
+      "translate": "advancements.the_liminal_divide.discologist.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "annouce_to_chat": true
+  },
+  "criteria": {
+    "has_all_discs": {
+      "trigger": "inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": ["the_liminal_divide:music_disc_youre_done"] },
+          { "items": ["the_liminal_divide:music_disc_found_footage"] },
+          { "items": ["the_liminal_divide:music_disc_six_forty_seven"] },
+          { "items": ["the_liminal_divide:music_disc_burning_memory"] },
+          { "items": ["the_liminal_divide:music_disc_world_on_fire"] },
+          { "items": ["the_liminal_divide:music_disc_looping_the_rooms"] },
+          { "items": ["the_liminal_divide:music_disc_radio_mix"] }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "music_disc.found_footage": {
+    "subtitle": "item.the_liminal_divide.music_disc_found_footage.desc",
+    "sounds": [{ "name": "the_liminal_divide:music_disc/found_footage", "stream": true }]
+  },
+
+  "music_disc.youre_done": {
+    "subtitle": "item.the_liminal_divide.music_disc_youre_done.desc",
+    "sounds": [{ "name": "the_liminal_divide:music_disc/youre_done", "stream": true }]
+  },
+
+  "music_disc.six_forty_seven": {
+    "subtitle": "item.the_liminal_divide.music_disc_six_forty_seven.desc",
+    "sounds": [{ "name": "the_liminal_divide:music_disc/six_forty_seven", "stream": true }]
+  },
+
+  "music_disc.burning_memory": {
+    "subtitle": "item.the_liminal_divide.music_disc_burning_memory.desc",
+    "sounds": [{ "name": "the_liminal_divide:music_disc/burning_memory", "stream": true }]
+  },
+
+  "music_disc.world_on_fire": {
+    "subtitle": "item.the_liminal_divide.music_disc_world_on_fire.desc",
+    "sounds": [{ "name": "the_liminal_divide:music_disc/world_on_fire", "stream": true }]
+  },
+
+  "music_disc.looping_the_rooms": {
+    "subtitle": "item.the_liminal_divide.music_disc_looping_the_rooms.desc",
+    "sounds": [{ "name": "the_liminal_divide:music_disc/looping_the_rooms", "stream": true }]
+  },
+
+  "music_disc.radio_mix": {
+    "subtitle": "item.the_liminal_divide.music_disc_radio_mix.desc",
+    "sounds": [{ "name": "the_liminal_divide:music_disc/radio_mix", "stream": true }]
+  }
+}

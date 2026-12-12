@@ -1,0 +1,21 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "minecraft:jukebox"
+    }
+  ],
+  "tool": {
+    "type": "farmersdelight:tool_action",
+    "action": "axe_dig"
+  },
+  "result": [
+    {
+      "item": "the_liminal_divide:dirty_music_disc"
+    },
+    {
+      "item": "minecraft:oak_planks",
+      "count": 4
+    }
+  ]
+}

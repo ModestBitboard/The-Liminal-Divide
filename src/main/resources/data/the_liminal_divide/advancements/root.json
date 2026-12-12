@@ -1,0 +1,21 @@
+{
+  "display": {
+    "icon": {
+      "item": "the_liminal_divide:tab_icon"
+    },
+    "title": {
+      "translate": "advancements.the_liminal_divide.root.title"
+    },
+    "description": {
+      "translate": "advancements.the_liminal_divide.root.description"
+    },
+    "background": "the_liminal_divide:textures/misc/background.png",
+    "show_toast": false,
+    "annouce_to_chat": true
+  },
+  "criteria": {
+    "entered_world": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}
