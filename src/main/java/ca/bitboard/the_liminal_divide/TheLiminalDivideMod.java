@@ -121,7 +121,7 @@ public class TheLiminalDivideMod {
                         level.playSound(null, player.blockPosition(), SoundEvents.BRUSH_GENERIC, SoundSource.PLAYERS, 1.0F, 1.1F);
                     }
 
-                    return InteractionResultHolder.sidedSuccess(heldStack, level.isClientSide());
+                    return InteractionResultHolder.sidedSuccess(player.getItemInHand(hand), level.isClientSide());
                 }
 
                 @Override
