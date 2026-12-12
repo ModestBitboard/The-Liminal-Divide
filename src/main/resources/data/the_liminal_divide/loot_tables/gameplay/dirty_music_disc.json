@@ -7,6 +7,7 @@
         { "type": "minecraft:item", "name": "the_liminal_divide:music_disc_found_footage", "weight": 1 },
 
         { "type": "minecraft:item", "name": "the_liminal_divide:music_disc_youre_done", "weight": 3 },
+        { "type": "minecraft:item", "name": "the_liminal_divide:music_disc_complex", "weight": 3 },
         { "type": "minecraft:item", "name": "the_liminal_divide:music_disc_six_forty_seven", "weight": 3 },
         { "type": "minecraft:item", "name": "the_liminal_divide:music_disc_burning_memory", "weight": 3 },
         { "type": "minecraft:item", "name": "the_liminal_divide:music_disc_world_on_fire", "weight": 3 },

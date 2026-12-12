@@ -19,8 +19,9 @@
       "trigger": "inventory_changed",
       "conditions": {
         "items": [
-          { "items": ["the_liminal_divide:music_disc_youre_done"] },
           { "items": ["the_liminal_divide:music_disc_found_footage"] },
+          { "items": ["the_liminal_divide:music_disc_youre_done"] },
+          { "items": ["the_liminal_divide:music_disc_complex"] },
           { "items": ["the_liminal_divide:music_disc_six_forty_seven"] },
           { "items": ["the_liminal_divide:music_disc_burning_memory"] },
           { "items": ["the_liminal_divide:music_disc_world_on_fire"] },

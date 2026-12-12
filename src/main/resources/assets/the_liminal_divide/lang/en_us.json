@@ -30,6 +30,9 @@
   "item.the_liminal_divide.music_disc_youre_done": "Music Disc",
   "item.the_liminal_divide.music_disc_youre_done.desc": "Kane Pixels - You're Done",
 
+  "item.the_liminal_divide.music_disc_complex": "Music Disc",
+  "item.the_liminal_divide.music_disc_complex.desc": "Kane Pixels - Complex",
+
   "item.the_liminal_divide.music_disc_six_forty_seven": "Music Disc",
   "item.the_liminal_divide.music_disc_six_forty_seven.desc": "Instupendo - Six Forty Seven",
 
@@ -50,5 +53,5 @@
   "advancements.the_liminal_divide.data_recovery.title": "Data Recovery",
   "advancements.the_liminal_divide.data_recovery.description": "Recover a music disc from a jukebox",
   "advancements.the_liminal_divide.discologist.title": "Discologist",
-  "advancements.the_liminal_divide.discologist.description": "Collect all seven special music discs from The Liminal Divide"
+  "advancements.the_liminal_divide.discologist.description": "Collect all eight special music discs from The Liminal Divide"
 }
