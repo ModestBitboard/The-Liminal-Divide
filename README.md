@@ -3,8 +3,8 @@ This is a simple add-on mod for the modpack [Liminal Industries - Rescripted](ht
 
 The mod currently adds the following:
 - 5 new custom paintings (Divide, Pools, Infestation, Kitt, and Blot)
-- 7 new special music discs
-- "Dirty Music Disc" item that turns into a random one of the 7 music discs on right-click (data-driven via loot table)
+- 8 new special music discs
+- "Dirty Music Disc" item that turns into a random one of the 8 music discs on right-click (data-driven via loot table)
 - "Heart of the Complex" trophy block
 - 2 new advancements (Data Recovery and Discologist)
 
