@@ -2,6 +2,7 @@
   "itemGroup.the_liminal_divide": "The Liminal Divide",
 
   "item.the_liminal_divide.tab_icon": "The Liminal Divide",
+  "item.the_liminal_divide.blank_music_disc": "Blank Music Disc",
   "item.the_liminal_divide.dirty_music_disc": "Dirty Music Disc",
   "item.the_liminal_divide.dirty_music_disc.tooltip": "Right-click to wipe away the dust...",
 
@@ -27,11 +28,14 @@
   "item.the_liminal_divide.music_disc_found_footage": "Music Disc",
   "item.the_liminal_divide.music_disc_found_footage.desc": "Kane Pixels - Found Footage",
 
+  "item.the_liminal_divide.music_disc_complex": "Music Disc",
+  "item.the_liminal_divide.music_disc_complex.desc": "Kane Pixels - Complex",
+
   "item.the_liminal_divide.music_disc_youre_done": "Music Disc",
   "item.the_liminal_divide.music_disc_youre_done.desc": "Kane Pixels - You're Done",
 
-  "item.the_liminal_divide.music_disc_complex": "Music Disc",
-  "item.the_liminal_divide.music_disc_complex.desc": "Kane Pixels - Complex",
+  "item.the_liminal_divide.music_disc_deeper_walls": "Music Disc",
+  "item.the_liminal_divide.music_disc_deeper_walls.desc": "Kane Pixels - Deeper Than The Walls",
 
   "item.the_liminal_divide.music_disc_six_forty_seven": "Music Disc",
   "item.the_liminal_divide.music_disc_six_forty_seven.desc": "Instupendo - Six Forty Seven",
@@ -52,6 +56,10 @@
   "advancements.the_liminal_divide.root.description": "Welcome to the Backrooms",
   "advancements.the_liminal_divide.data_recovery.title": "Data Recovery",
   "advancements.the_liminal_divide.data_recovery.description": "Recover a music disc from a jukebox",
+  "advancements.the_liminal_divide.recycling.title": "Data Erasure",
+  "advancements.the_liminal_divide.recycling.description": "Repurpose an old music disc by sanding it down",
   "advancements.the_liminal_divide.discologist.title": "Discologist",
-  "advancements.the_liminal_divide.discologist.description": "Collect all eight special music discs from The Liminal Divide"
+  "advancements.the_liminal_divide.discologist.description": "Collect all nine special music discs from The Liminal Divide",
+  "advancements.the_liminal_divide.ivan_beck.title": "Ivan Beck",
+  "advancements.the_liminal_divide.ivan_beck.description": "Obtain the Heart of the Complex"
 }

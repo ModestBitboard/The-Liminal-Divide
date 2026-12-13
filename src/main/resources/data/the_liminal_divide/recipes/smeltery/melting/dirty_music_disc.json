@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "item": "the_liminal_divide:dirty_music_disc"
+  },
+  "result": {
+    "amount": 100,
+    "tag": "tconstruct:molten_diamond"
+  },
+  "temperature": 800,
+  "time": 100
+}

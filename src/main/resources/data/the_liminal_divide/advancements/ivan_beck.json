@@ -1,0 +1,28 @@
+{
+  "parent": "the_liminal_divide:root",
+  "display": {
+    "icon": {
+      "item": "the_liminal_divide:golden_wallpaper_trophy"
+    },
+    "title": {
+      "translate": "advancements.the_liminal_divide.ivan_beck.title"
+    },
+    "description": {
+      "translate": "advancements.the_liminal_divide.ivan_beck.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "annouce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "got_wallpaper_trophy": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": ["the_liminal_divide:golden_wallpaper_trophy"] }
+        ]
+      }
+    }
+  }
+}

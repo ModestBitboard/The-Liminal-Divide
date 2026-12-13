@@ -62,6 +62,7 @@ public class TheLiminalDivideMod {
     public static final RegistryObject<SoundEvent> YOURE_DONE_SOUND = registerSound("music_disc.youre_done");
     public static final RegistryObject<SoundEvent> COMPLEX_SOUND = registerSound("music_disc.complex");
     public static final RegistryObject<SoundEvent> SIX_FORTY_SEVEN_SOUND = registerSound("music_disc.six_forty_seven");
+    public static final RegistryObject<SoundEvent> DEEPER_WALLS_SOUND = registerSound("music_disc.deeper_walls");
     public static final RegistryObject<SoundEvent> BURNING_MEMORY_SOUND = registerSound("music_disc.burning_memory");
     public static final RegistryObject<SoundEvent> WORLD_ON_FIRE_SOUND = registerSound("music_disc.world_on_fire");
     public static final RegistryObject<SoundEvent> LOOPING_THE_ROOMS_SOUND = registerSound("music_disc.looping_the_rooms");
@@ -74,20 +75,25 @@ public class TheLiminalDivideMod {
             () -> new RecordItem(2, COMPLEX_SOUND, new Item.Properties().stacksTo(1).rarity(Rarity.RARE), 7322));
     public static final RegistryObject<Item> DISC_YOURE_DONE = ITEMS.register("music_disc_youre_done",
             () -> new RecordItem(3, YOURE_DONE_SOUND, new Item.Properties().stacksTo(1).rarity(Rarity.RARE), 3099));
+    public static final RegistryObject<Item> DISC_DEEPER_WALLS = ITEMS.register("music_disc_deeper_walls",
+            () -> new RecordItem(4, DEEPER_WALLS_SOUND, new Item.Properties().stacksTo(1).rarity(Rarity.RARE), 5544));
     public static final RegistryObject<Item> DISC_SIX_FORTY_SEVEN = ITEMS.register("music_disc_six_forty_seven",
-            () -> new RecordItem(4, SIX_FORTY_SEVEN_SOUND, new Item.Properties().stacksTo(1).rarity(Rarity.RARE), 2441));
+            () -> new RecordItem(5, SIX_FORTY_SEVEN_SOUND, new Item.Properties().stacksTo(1).rarity(Rarity.RARE), 2441));
     public static final RegistryObject<Item> DISC_BURNING_MEMORY = ITEMS.register("music_disc_burning_memory",
-            () -> new RecordItem(5, BURNING_MEMORY_SOUND, new Item.Properties().stacksTo(1).rarity(Rarity.RARE), 4249));
+            () -> new RecordItem(6, BURNING_MEMORY_SOUND, new Item.Properties().stacksTo(1).rarity(Rarity.RARE), 4249));
     public static final RegistryObject<Item> DISC_WORLD_ON_FIRE = ITEMS.register("music_disc_world_on_fire",
-            () -> new RecordItem(6, WORLD_ON_FIRE_SOUND, new Item.Properties().stacksTo(1).rarity(Rarity.RARE), 3687));
+            () -> new RecordItem(7, WORLD_ON_FIRE_SOUND, new Item.Properties().stacksTo(1).rarity(Rarity.RARE), 3687));
     public static final RegistryObject<Item> DISC_LOOPING_THE_ROOMS = ITEMS.register("music_disc_looping_the_rooms",
-            () -> new RecordItem(7, LOOPING_THE_ROOMS_SOUND, new Item.Properties().stacksTo(1).rarity(Rarity.RARE), 2685));
+            () -> new RecordItem(8, LOOPING_THE_ROOMS_SOUND, new Item.Properties().stacksTo(1).rarity(Rarity.RARE), 2685));
     public static final RegistryObject<Item> DISC_RADIO_MIX = ITEMS.register("music_disc_radio_mix",
-            () -> new RecordItem(8, RADIO_MIX_SOUND, new Item.Properties().stacksTo(1).rarity(Rarity.RARE), 72000));
+            () -> new RecordItem(9, RADIO_MIX_SOUND, new Item.Properties().stacksTo(1).rarity(Rarity.RARE), 72000));
 
     // Other items
     public static final RegistryObject<Item> TAB_ICON = ITEMS.register("tab_icon",
             () -> new Item(new Item.Properties().stacksTo(1).rarity(Rarity.EPIC)));
+
+    public static final RegistryObject<Item> BLANK_MUSIC_DISC = ITEMS.register("blank_music_disc",
+            () -> new Item(new Item.Properties().stacksTo(16).rarity(Rarity.UNCOMMON)));
 
     public static final RegistryObject<Item> DIRTY_MUSIC_DISC = ITEMS.register("dirty_music_disc",
             () -> new Item(new Item.Properties().stacksTo(16).rarity(Rarity.UNCOMMON)) {
@@ -208,10 +214,12 @@ public class TheLiminalDivideMod {
                     .icon(() -> TAB_ICON.get().getDefaultInstance())
                     .displayItems((parameters, output) -> {
                         output.accept(PRESENT_ITEM.get());
+                        output.accept(BLANK_MUSIC_DISC.get());
                         output.accept(DIRTY_MUSIC_DISC.get());
                         output.accept(DISC_FOUND_FOOTAGE.get());
-                        output.accept(DISC_YOURE_DONE.get());
                         output.accept(DISC_COMPLEX.get());
+                        output.accept(DISC_YOURE_DONE.get());
+                        output.accept(DISC_DEEPER_WALLS.get());
                         output.accept(DISC_SIX_FORTY_SEVEN.get());
                         output.accept(DISC_BURNING_MEMORY.get());
                         output.accept(DISC_WORLD_ON_FIRE.get());

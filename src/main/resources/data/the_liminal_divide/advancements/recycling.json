@@ -1,0 +1,27 @@
+{
+  "parent": "the_liminal_divide:data_recovery",
+  "display": {
+    "icon": {
+      "item": "the_liminal_divide:blank_music_disc"
+    },
+    "title": {
+      "translate": "advancements.the_liminal_divide.recycling.title"
+    },
+    "description": {
+      "translate": "advancements.the_liminal_divide.recycling.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "annouce_to_chat": true
+  },
+  "criteria": {
+    "got_blank_disc": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": ["the_liminal_divide:blank_music_disc"] }
+        ]
+      }
+    }
+  }
+}

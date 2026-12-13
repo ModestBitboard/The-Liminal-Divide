@@ -3,15 +3,16 @@ This is a simple add-on mod for the modpack [Liminal Industries - Rescripted](ht
 
 The mod currently adds the following:
 - 5 new custom paintings (Divide, Pools, Infestation, Kitt, and Blot)
-- 8 new special music discs
-- "Dirty Music Disc" item that turns into a random one of the 8 music discs on right-click (data-driven via loot table)
+- 9 new special music discs
+- "Dirty Music Disc" item that turns into a random one of the 9 music discs on right-click (data-driven via loot table)
 - "Heart of the Complex" trophy block
 - 2 new advancements (Data Recovery and Discologist)
 
 ## Music discs:
 - [Kane Pixels - Found Footage](https://youtu.be/H4dGpz6cnHo)
-- [Kane Pixels - You're Done](https://youtu.be/dDFbTYYPLPM)
 - [Kane Pixels - Complex](https://youtu.be/-Hc5BDAujJU)
+- [Kane Pixels - You're Done](https://youtu.be/dDFbTYYPLPM)
+- [Kane Pixels - Deeper Than The Walls](https://youtu.be/i74deJc6ku0)
 - [Instupendo - Six Forty Seven](https://youtu.be/YHlcmmkiwbU)
 - [The Caretaker - It's just a burning memory](https://youtu.be/xADSDapqn9o)
 - [The Ink Spots - I Don’t Want to Set the World on Fire](https://youtu.be/6l6vqPUM_FE)

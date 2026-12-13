@@ -1,0 +1,13 @@
+{
+  "type": "create:sandpaper_polishing",
+  "ingredients": [
+    {
+      "tag": "the_liminal_divide:sandable_discs"
+    }
+  ],
+  "results": [
+    {
+      "item": "the_liminal_divide:blank_music_disc"
+    }
+  ]
+}

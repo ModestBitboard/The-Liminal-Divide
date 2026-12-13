@@ -4,14 +4,19 @@
     "sounds": [{ "name": "the_liminal_divide:music_disc/found_footage", "stream": true }]
   },
 
+  "music_disc.complex": {
+    "subtitle": "item.the_liminal_divide.music_disc_complex.desc",
+    "sounds": [{ "name": "the_liminal_divide:music_disc/complex", "stream": true }]
+  },
+
   "music_disc.youre_done": {
     "subtitle": "item.the_liminal_divide.music_disc_youre_done.desc",
     "sounds": [{ "name": "the_liminal_divide:music_disc/youre_done", "stream": true }]
   },
 
-  "music_disc.complex": {
-    "subtitle": "item.the_liminal_divide.music_disc_complex.desc",
-    "sounds": [{ "name": "the_liminal_divide:music_disc/complex", "stream": true }]
+  "music_disc.deeper_walls": {
+    "subtitle": "item.the_liminal_divide.music_disc_deeper_walls.desc",
+    "sounds": [{ "name": "the_liminal_divide:music_disc/deeper_walls", "stream": true }]
   },
 
   "music_disc.six_forty_seven": {

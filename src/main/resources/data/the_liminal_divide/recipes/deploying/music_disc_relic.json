@@ -1,0 +1,16 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    {
+      "item": "the_liminal_divide:blank_music_disc"
+    },
+    {
+      "item": "minecraft:terracotta"
+    }
+  ],
+  "results": [
+    {
+      "item": "minecraft:music_disc_relic"
+    }
+  ]
+}
